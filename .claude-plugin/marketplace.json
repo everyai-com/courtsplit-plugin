@@ -1,0 +1,14 @@
+{
+  "name": "courtsplit",
+  "description": "CourtSplit: Split court costs, settle up.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "courtsplit",
+      "source": "./",
+      "description": "Split court costs, settle up: split costs, settle up, split series, rotation plan."
+    }
+  ]
+}

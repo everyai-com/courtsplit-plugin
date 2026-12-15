@@ -1,0 +1,26 @@
+{
+  "name": "courtsplit",
+  "version": "1.0.0",
+  "description": "Split court costs, settle up: split costs, settle up, split series, rotation plan.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://court-split.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/courtsplit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "costs",
+    "plan",
+    "rotation",
+    "series",
+    "settle",
+    "split",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "CourtSplit",
+  "documentationUrl": "https://court-split.magicteams.ai/",
+  "supportUrl": "https://court-split.magicteams.ai/support",
+  "privacyPolicyUrl": "https://court-split.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://court-split.magicteams.ai/terms"
+}

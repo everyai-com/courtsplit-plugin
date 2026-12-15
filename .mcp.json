@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "courtsplit": {
+      "type": "http",
+      "url": "https://court-split.magicteams.ai/mcp"
+    }
+  }
+}
